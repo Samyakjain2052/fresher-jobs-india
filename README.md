@@ -1,6 +1,6 @@
 # Fresher jobs and internships in India
 
-**465 open jobs and internships for freshers** · 42 added in the last 2 days · updated 21 December 2026
+**470 open jobs and internships for freshers** · 44 added in the last 2 days · updated 21 December 2026
 
 Off-campus jobs and internships open to freshers in India, gathered every day from company career pages and job sites. Closed jobs and listings with scam signs are left out. Tap a role for the full job description and the link to apply.
 
@@ -10,12 +10,14 @@ Off-campus jobs and internships open to freshers in India, gathered every day fr
 
 > **No fee, ever.** A real job never asks you to pay for a form, training or "registration". If a job here asks for money, open it and tap **Fake / asks for money**, and we take it down.
 
-## 💻 Tech jobs and internships (169)
+## 💻 Tech jobs and internships (173)
 
 Software, data, design, product and core engineering.
 
 | Company | Role | Location | Type | Pay | Added |
 | --- | --- | --- | --- | --- | --- |
+| **TexaWave innovation private limted.** | [Embedded Systems Intern Hardware + Iot](https://hireorbit.net/fresher-jobs/6b2828fd691f19352393912d?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Chennai | Internship | ₹5,000/month after 3 months training | 21 Dec |
+| **TSk MARKETING MANAGEMENT** | [Cyber Security Intern](https://hireorbit.net/fresher-jobs/6b2828f3691f19352393911d?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Tamil Nadu | Internship | Rs. 5,000 - Rs. 8,000 per month | 21 Dec |
 | **Philips** | [Intern - HIC - Pune](https://hireorbit.net/fresher-jobs/6b26f8a851f08cac727dd6da?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Pune | Internship | — | 20 Dec |
 | **IROV Technologies Private Limited** | [Product designer - Intern](https://hireorbit.net/fresher-jobs/6b25aabe777b05586ce5ed91?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Kochi | Internship | — | 19 Dec |
 | **Paytm** | [Product Design Internship - Growth & Communication](https://hireorbit.net/fresher-jobs/6b25aabc777b05586ce5ed8a?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Noida | Internship | — | 19 Dec |
@@ -113,6 +115,7 @@ Software, data, design, product and core engineering.
 | **Sdmnc Software Private Limited** | [Software Developer Intern](https://hireorbit.net/fresher-jobs/6b22456ba4bbfbb36a68979d?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Pune | Internship | — | 16 Dec |
 | **Motorola Solutions** | [Incentive Compensation Developer Intern](https://hireorbit.net/fresher-jobs/6b224558a4bbfbb36a689799?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 16 Dec |
 | **PGAGI** | [Product Design & Full-Stack Development Intern - Fresher](https://hireorbit.net/fresher-jobs/6b224555a4bbfbb36a689793?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | ₹ 2,00,000 - 3,00,000 /year | 16 Dec |
+| **PGAGI** | [Product Design & Full-Stack Development Intern - Fresher](https://hireorbit.net/fresher-jobs/6b224555a4bbfbb36a689793?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | ₹ 2,00,000 - 3,00,000 /year | 16 Dec |
 | **Zephvion Pvt. Ltd.** | [Fullstack Product Engineer](https://hireorbit.net/fresher-jobs/6b224552a4bbfbb36a68978e?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | unpaid initial three-month internship; possible stipend on extension | 16 Dec |
 | **Value At Void** | [Motion Graphic Design Intern](https://hireorbit.net/fresher-jobs/6b224542a4bbfbb36a689788?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Remote | Internship | — | 16 Dec |
 | **Nesa Software Pvt Ltd** | [Python Developer Trainee (AI)](https://hireorbit.net/fresher-jobs/6b224534a4bbfbb36a689778?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Kochi | Full-time | ₹5,000.00 - ₹12,000.00 per month | 16 Dec |
@@ -148,6 +151,7 @@ Software, data, design, product and core engineering.
 | **BLG Construction Services Pvt Ltd** | [Btech (Civil) Fresher](https://hireorbit.net/fresher-jobs/6b21c8eeb174a40fe10204b9?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Madhya Pradesh | Full-time | ₹8,000.00 - ₹15,000.00 per month | 16 Dec |
 | **Stalwarts Servicios** | [Bachelor of electrical and Mechanical Engineering - Freshers](https://hireorbit.net/fresher-jobs/6b21c8abb174a40fe10204b4?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | India | Full-time | ₹150,000.00 - ₹200,000.00 per year | 16 Dec |
 | **Peoplevia Business Solutions** | [Electrical Design Engineer](https://hireorbit.net/fresher-jobs/6b21b3c4b174a40fe10202de?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Full-time | — | 16 Dec |
+| **Forus Electric** | [Graduate Electrical Engineer (Fresher)](https://hireorbit.net/fresher-jobs/6b21b3c2b174a40fe10202d8?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | India | Full-time | — | 16 Dec |
 | **Forus Electric** | [Graduate Electrical Engineer (Fresher)](https://hireorbit.net/fresher-jobs/6b21b3c2b174a40fe10202d8?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | India | Full-time | — | 16 Dec |
 | **Maharshi Udhyog** | [Automation Engineer – Fresher (Electrical)](https://hireorbit.net/fresher-jobs/6b21b3c0b174a40fe10202d3?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Ahmedabad | Full-time | ₹20,000.00 - ₹30,000.00 per month | 16 Dec |
 | **SAN Engineering and Locomotive Company Limited** | [Graduate Engineer Trainee (GET) – Mechanical](https://hireorbit.net/fresher-jobs/6b21b3b9b174a40fe10202ce?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Hyderabad | Full-time | Up to ₹345,000.00 per year | 16 Dec |
@@ -186,7 +190,7 @@ Software, data, design, product and core engineering.
 | **CloudSEK** | [Customer Threat Advisor - Intern (Offensive)](https://hireorbit.net/fresher-jobs/6b2063e89435dee1b6397e69?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 15 Dec |
 | **Paytm** | [Product Design Intern - Growth & Communication](https://hireorbit.net/fresher-jobs/6b2063bd9435dee1b6397e48?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Noida | Internship | — | 15 Dec |
 
-## 📈 Non-tech jobs and internships (205)
+## 📈 Non-tech jobs and internships (206)
 
 Sales, marketing, HR, finance, operations, support and content. Good for B.Com, BBA, BA and B.Sc freshers.
 
@@ -315,6 +319,7 @@ Sales, marketing, HR, finance, operations, support and content. Good for B.Com, 
 | **Niyo Solutions Inc.** | [Business Development (Sales) Internship](https://hireorbit.net/fresher-jobs/6b224667a4bbfbb36a689870?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Delhi | Internship | — | 16 Dec |
 | **Legalvise** | [Business Development (Sales) Internship](https://hireorbit.net/fresher-jobs/6b224664a4bbfbb36a68986c?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Gurugram, Noida | Internship | — | 16 Dec |
 | **Transtrack Aeroservices Private Limited** | [Operations - Internship](https://hireorbit.net/fresher-jobs/6b22465ea4bbfbb36a689868?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bhubaneswar | Internship | INR₹ 5,000 - 8,000 /month | 16 Dec |
+| **SkillDZire Technologies Pvt Ltd** | [Business Operations Executive Intern](https://hireorbit.net/fresher-jobs/6b224658a4bbfbb36a689860?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Hyderabad | Internship | — | 16 Dec |
 | **SkillDZire Technologies Pvt Ltd** | [Business Operations Executive Intern](https://hireorbit.net/fresher-jobs/6b224658a4bbfbb36a689860?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Hyderabad | Internship | — | 16 Dec |
 | **Newton school of Technology** | [Operations Intern](https://hireorbit.net/fresher-jobs/6b224655a4bbfbb36a68985c?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | ₹8,000.00 - ₹32,000.00 per month | 16 Dec |
 | **Medius Technologies Private Limited** | [Operations - Internship](https://hireorbit.net/fresher-jobs/6b224652a4bbfbb36a689858?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Navi Mumbai | Internship | INR₹ 6,500 - 10,000 /month | 16 Dec |
