@@ -1,6 +1,6 @@
 # Fresher jobs and internships in India
 
-**625 open jobs and internships for freshers** · 21 added in the last 2 days · updated 28 December 2026
+**635 open jobs and internships for freshers** · 108 added in the last 2 days · updated 29 December 2026
 
 Off-campus jobs and internships open to freshers in India, gathered every day from company career pages and job sites. Closed jobs and listings with scam signs are left out. Tap a role for the full job description and the link to apply.
 
@@ -10,12 +10,44 @@ Off-campus jobs and internships open to freshers in India, gathered every day fr
 
 > **No fee, ever.** A real job never asks you to pay for a form, training or "registration". If a job here asks for money, open it and tap **Fake / asks for money**, and we take it down.
 
-## 💻 Tech jobs and internships (265)
+## 💻 Tech jobs and internships (262)
 
 Software, data, design, product and core engineering.
 
 | Company | Role | Location | Type | Pay | Added |
 | --- | --- | --- | --- | --- | --- |
+| **MaanavaN** | [Web Developer Intern](https://hireorbit.net/fresher-jobs/6b32dff8995c9843a5513f10?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Chennai | Internship | — | 29 Dec |
+| **IAT technologies** | [Full Stack Developer Internship](https://hireorbit.net/fresher-jobs/6b32dff8995c9843a5513f0b?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Chennai | Internship | — | 29 Dec |
+| **DVERTEX INFO SYSTEM PRIVATE LIMITED** | [Mobile Application Developer Intern](https://hireorbit.net/fresher-jobs/6b32dff5995c9843a5513f07?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Greater Noida | Internship | — | 29 Dec |
+| **RAZORSE Software Pvt. Ltd** | [.NET Developer Intern / Fresher](https://hireorbit.net/fresher-jobs/6b32dff5995c9843a5513f03?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Noida | Internship | — | 29 Dec |
+| **Google India** | [Software Engineering PhD Intern, Summer](https://hireorbit.net/fresher-jobs/6b32dff1995c9843a5513efd?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Hyderabad | Internship | — | 29 Dec |
+| **QPact** | [Engineer Intern](https://hireorbit.net/fresher-jobs/6b32dff1995c9843a5513ef8?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Hyderabad | Internship | — | 29 Dec |
+| **Maxgen Technologies Private Limited** | [Python Developer - Internship](https://hireorbit.net/fresher-jobs/6b32dfed995c9843a5513ef0?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Pune | Internship | — | 29 Dec |
+| **MAXGEN TECHNOLOGIES PRIVATE LIMITED** | [Full Stack Internship in Pune](https://hireorbit.net/fresher-jobs/6b32dfed995c9843a5513eec?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Maharashtra | Internship | — | 29 Dec |
+| **Assetcues Solutions Private Limited** | [Angular Developer - Internship](https://hireorbit.net/fresher-jobs/6b32dfed995c9843a5513ee8?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Pune | Internship | — | 29 Dec |
+| **Axioneuarx Pvt Ltd** | [Backend Developer Intern](https://hireorbit.net/fresher-jobs/6b32dfed995c9843a5513ee4?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Pune | Internship | — | 29 Dec |
+| **HyperHorizon** | [Embedded Software Engineer - Intern](https://hireorbit.net/fresher-jobs/6b32dfe9995c9843a5513ede?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Hosur | Internship | — | 29 Dec |
+| **Google India** | [Software Engineering PhD Intern, Summer](https://hireorbit.net/fresher-jobs/6b32dfe9995c9843a5513ed9?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Bengaluru | Internship | — | 29 Dec |
+| **NVIDIA** | [NVIDIA Bengaluru Hiring Networking Software Intern / Spring 2027](https://hireorbit.net/fresher-jobs/6b32dfe9995c9843a5513ed5?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Bengaluru | Internship | — | 29 Dec |
+| **Systemstar Infotech India** | [Front End Developer Internship (Bengaluru)](https://hireorbit.net/fresher-jobs/6b32dfe8995c9843a5513ed1?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Bengaluru | Internship | — | 29 Dec |
+| **Sigvitas Pvt Ltd** | [Internship - Software](https://hireorbit.net/fresher-jobs/6b32dfe8995c9843a5513ecc?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Bengaluru | Internship | — | 29 Dec |
+| **HireLane** | [UI Designer Intern at Solvative](https://hireorbit.net/fresher-jobs/6b32dfe5995c9843a5513ec8?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | India | Internship | — | 29 Dec |
+| **DigitalDose** | [Product Designer Intern](https://hireorbit.net/fresher-jobs/6b32dfe4995c9843a5513ec3?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | India | Internship | — | 29 Dec |
+| **R1 RCM** | [Associate Analyst - Apprentice](https://hireorbit.net/fresher-jobs/6b32dfdc995c9843a5513ead?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Noida | Apprenticeship | — | 29 Dec |
+| **Vertiv** | [Diploma Engineer Trainee - Electrical (2026 passout)](https://hireorbit.net/fresher-jobs/6b32dfc9995c9843a5513e50?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Chennai | Full-time | — | 29 Dec |
+| **Honeywell** | [Intern Bachelors Chemical Eng](https://hireorbit.net/fresher-jobs/6b32dfc6995c9843a5513e3e?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Bengaluru | Internship | — | 29 Dec |
+| **Pentair** | [Graduate Engineer Trainee](https://hireorbit.net/fresher-jobs/6b32dfc4995c9843a5513e38?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Goa | Full-time | — | 29 Dec |
+| **Guidehouse** | [IT Cyber Security (India) T2](https://hireorbit.net/fresher-jobs/6b32df90995c9843a5513dee?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Hyderabad, Thiruvananthapuram | Full-time | Competitive salary + shift differential for nights/weekends | 29 Dec |
+| **Target** | [Apprentice - Technology](https://hireorbit.net/fresher-jobs/6b32df88995c9843a5513de8?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Bengaluru | Full-time | — | 29 Dec |
+| **Target** | [Apprentice - Retail Ops](https://hireorbit.net/fresher-jobs/6b32df85995c9843a5513de5?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Bengaluru | Full-time | — | 29 Dec |
+| **Analog Devices** | [Engineer, Manufacturing Engineering](https://hireorbit.net/fresher-jobs/6b32df5e995c9843a5513dbe?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Gandhinagar | Full-time | — | 29 Dec |
+| **Motorola Solutions** | [Industrial Design Intern](https://hireorbit.net/fresher-jobs/6b32dee9995c9843a5513d3d?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Bengaluru | Internship | — | 29 Dec |
+| **Vertiv** | [Engineer I Mechanical Engineering IX](https://hireorbit.net/fresher-jobs/6b32deb8995c9843a5513d0a?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Pune | Full-time | — | 29 Dec |
+| **S&P Global** | [Apprentice, Data Research](https://hireorbit.net/fresher-jobs/6b32de55995c9843a5513cb1?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Ahmedabad | Full-time | — | 29 Dec |
+| **JLL** | [Intern - Tech & AI Automation](https://hireorbit.net/fresher-jobs/6b32de3a995c9843a5513c97?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Gurugram | Internship | — | 29 Dec |
+| **S&P Global** | [Data Research – Associate](https://hireorbit.net/fresher-jobs/6b32de12995c9843a5513c76?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Hyderabad | Full-time | — | 29 Dec |
+| **Texas Instruments** | [Validation/Characterization Engineer](https://hireorbit.net/fresher-jobs/6b32ddf1995c9843a5513c5b?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Bengaluru | Full-time | — | 29 Dec |
+| **Oracle** | [Application Software Engineer 1](https://hireorbit.net/fresher-jobs/6b32dde2995c9843a5513c4b?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Bengaluru | Full-time | — | 29 Dec |
 | **Mxpertz Infolabs** | [Python Ai/ml Trainee](https://hireorbit.net/fresher-jobs/6b3185df54b3074937988aa5?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Indore | Internship | 8,000.00 - 12,000.00 per month | 28 Dec |
 | **Endeavor IT Solution** | [Junior PHP Developer](https://hireorbit.net/fresher-jobs/6b31438a54b30749379886f3?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Indore | Full-time | — | 27 Dec |
 | **Endeavor IT Solution** | [PHP Developer](https://hireorbit.net/fresher-jobs/6b31438954b30749379886ef?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Indore | Full-time | — | 27 Dec |
@@ -23,19 +55,19 @@ Software, data, design, product and core engineering.
 | **DigiAlert** | [SOC-3 Month Internship](https://hireorbit.net/fresher-jobs/6b31435a54b30749379886c7?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Chennai | Internship | — | 27 Dec |
 | **College Kaksha** | [Cyber Security Intern Network Security](https://hireorbit.net/fresher-jobs/6b31435754b30749379886c0?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Remote · Mumbai | Internship | — | 27 Dec |
 | **Gateway Software Solutions** | [SOC Analyst - Internship](https://hireorbit.net/fresher-jobs/6b31435554b30749379886bb?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Puducherry | Internship | INR₹ 11,000 - 14,500 /month | 27 Dec |
-| **college kaksha** | [DevOps Engineer Intern](https://hireorbit.net/fresher-jobs/6b303502318e8a16de7fa07c?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Remote | Internship | — | 27 Dec |
-| **CoderWing** | [Python AI & ML Trainee – Fresher](https://hireorbit.net/fresher-jobs/6b3034f3318e8a16de7fa072?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Indore | Internship | ₹8,000.00 - ₹10,000.00 per month | 27 Dec |
-| **Antino** | [Backend Engineer - Python & AI/ML - Fresher](https://hireorbit.net/fresher-jobs/6b3034f0318e8a16de7fa06e?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Gurugram | Full-time | ₹ 6,00,000 - 8,00,000 /year | 27 Dec |
-| **Stage-X** | [Frontend Engineer - AI Products (Fresher)](https://hireorbit.net/fresher-jobs/6b3034ed318e8a16de7fa06a?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Bengaluru | Full-time | Rs. 300,000 - Rs. 500,000 per year | 27 Dec |
-| **FirstHyre AI** | [Software Test Engineer (Fresher)](https://hireorbit.net/fresher-jobs/6b3034eb318e8a16de7fa065?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Hyderabad | Full-time | ₹5 LPA | 27 Dec |
-| **Info Origin Inc.** | [Fresher AI Engineer(Python+AI)](https://hireorbit.net/fresher-jobs/6b3034e7318e8a16de7fa05c?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Dehradun | Full-time | — | 27 Dec |
-| **Hire Glocal** | [AI Engineer - Fresher](https://hireorbit.net/fresher-jobs/6b3034e4318e8a16de7fa058?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Mumbai | Full-time | — | 27 Dec |
-| **ASPIRE10X** | [AI & Data Analytics Intern](https://hireorbit.net/fresher-jobs/6b3034de318e8a16de7fa051?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Hyderabad | Internship | — | 27 Dec |
-| **LamaxAI Technologies** | [Artificial Intelligence Engineer Intern](https://hireorbit.net/fresher-jobs/6b3034d9318e8a16de7fa04c?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Kochi | Internship | — | 27 Dec |
-| **paypal** | [Machine Learning, AI Intern](https://hireorbit.net/fresher-jobs/6b3034d6318e8a16de7fa048?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Chennai | Internship | — | 27 Dec |
-| **Gateway Software Solutions** | [AI / Machine Learning & Data Science - Internship](https://hireorbit.net/fresher-jobs/6b3034d3318e8a16de7fa044?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Tamil Nadu | Internship | INR₹ 11,000 - 14,000 /month | 27 Dec |
-| **domesly** | [Kotlin / Android Internship](https://hireorbit.net/fresher-jobs/6b3034ce318e8a16de7fa03f?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Visakhapatnam | Internship | 15,000/month | 27 Dec |
-| **Endeavor It solution** | [Minor/ Major Project Internships(Android)](https://hireorbit.net/fresher-jobs/6b3034cb318e8a16de7fa03b?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Indore | Internship | — | 27 Dec |
+| **college kaksha** | [DevOps Engineer Intern](https://hireorbit.net/fresher-jobs/6b303502318e8a16de7fa07c?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Remote | Internship | — | 27 Dec |
+| **CoderWing** | [Python AI & ML Trainee – Fresher](https://hireorbit.net/fresher-jobs/6b3034f3318e8a16de7fa072?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Indore | Internship | ₹8,000.00 - ₹10,000.00 per month | 27 Dec |
+| **Antino** | [Backend Engineer - Python & AI/ML - Fresher](https://hireorbit.net/fresher-jobs/6b3034f0318e8a16de7fa06e?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Gurugram | Full-time | ₹ 6,00,000 - 8,00,000 /year | 27 Dec |
+| **Stage-X** | [Frontend Engineer - AI Products (Fresher)](https://hireorbit.net/fresher-jobs/6b3034ed318e8a16de7fa06a?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Full-time | Rs. 300,000 - Rs. 500,000 per year | 27 Dec |
+| **FirstHyre AI** | [Software Test Engineer (Fresher)](https://hireorbit.net/fresher-jobs/6b3034eb318e8a16de7fa065?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Hyderabad | Full-time | ₹5 LPA | 27 Dec |
+| **Info Origin Inc.** | [Fresher AI Engineer(Python+AI)](https://hireorbit.net/fresher-jobs/6b3034e7318e8a16de7fa05c?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Dehradun | Full-time | — | 27 Dec |
+| **Hire Glocal** | [AI Engineer - Fresher](https://hireorbit.net/fresher-jobs/6b3034e4318e8a16de7fa058?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Mumbai | Full-time | — | 27 Dec |
+| **ASPIRE10X** | [AI & Data Analytics Intern](https://hireorbit.net/fresher-jobs/6b3034de318e8a16de7fa051?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Hyderabad | Internship | — | 27 Dec |
+| **LamaxAI Technologies** | [Artificial Intelligence Engineer Intern](https://hireorbit.net/fresher-jobs/6b3034d9318e8a16de7fa04c?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Kochi | Internship | — | 27 Dec |
+| **paypal** | [Machine Learning, AI Intern](https://hireorbit.net/fresher-jobs/6b3034d6318e8a16de7fa048?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Chennai | Internship | — | 27 Dec |
+| **Gateway Software Solutions** | [AI / Machine Learning & Data Science - Internship](https://hireorbit.net/fresher-jobs/6b3034d3318e8a16de7fa044?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Tamil Nadu | Internship | INR₹ 11,000 - 14,000 /month | 27 Dec |
+| **domesly** | [Kotlin / Android Internship](https://hireorbit.net/fresher-jobs/6b3034ce318e8a16de7fa03f?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Visakhapatnam | Internship | 15,000/month | 27 Dec |
+| **Endeavor It solution** | [Minor/ Major Project Internships(Android)](https://hireorbit.net/fresher-jobs/6b3034cb318e8a16de7fa03b?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Indore | Internship | — | 27 Dec |
 | **Maxgen Technologies Private** | [JAVA DEVELOPER INTERNSHIP](https://hireorbit.net/fresher-jobs/6b2ee37e318e8a16de7f98fb?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Maharashtra | Internship | — | 26 Dec |
 | **PinnacleU** | [Software Developer Intern - Full Stack](https://hireorbit.net/fresher-jobs/6b2ee37c318e8a16de7f98f6?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Delhi | Internship | — | 26 Dec |
 | **Sachiva Web & Security** | [Full Stack Developer Intern](https://hireorbit.net/fresher-jobs/6b2ee373318e8a16de7f98ec?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Gwalior | Internship | ₹5,000 - ₹10,000 per month | 26 Dec |
@@ -49,7 +81,6 @@ Software, data, design, product and core engineering.
 | **Alstonair Technologies Private Limited** | [Software Developer Intern](https://hireorbit.net/fresher-jobs/6b2ee353318e8a16de7f98c0?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 26 Dec |
 | **Rubrik** | [Product Management Intern, Rubrik Security Cloud Private (RSC-P)](https://hireorbit.net/fresher-jobs/6b2ee34d318e8a16de7f98b9?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 26 Dec |
 | **SellerGrid** | [Product Management - Internship](https://hireorbit.net/fresher-jobs/6b2ee34a318e8a16de7f98b5?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | INR₹ 10,000 - 10,001 /month | 26 Dec |
-| **Exactable** | [Product Management Intern](https://hireorbit.net/fresher-jobs/6b2ee348318e8a16de7f98b1?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Pune | Internship | — | 26 Dec |
 | **Aaroor arasan product management** | [Product Management Intern](https://hireorbit.net/fresher-jobs/6b2ee346318e8a16de7f98ad?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Coimbatore | Internship | ₹7,000.00 - ₹12,000.00 per month | 26 Dec |
 | **Atica Global** | [Hotel Pricing & Revenue Analyst (US Hotels - Freshers)](https://hireorbit.net/fresher-jobs/6b2d9209318e8a16de7f8e62?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Pune | Full-time | ₹4.2 LPA CTC + Variable | 25 Dec |
 | **Kapture CX** | [Forward Deployed Engineer (FDE)](https://hireorbit.net/fresher-jobs/6b2d91af318e8a16de7f8de6?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Full-time | — | 25 Dec |
@@ -247,48 +278,41 @@ Software, data, design, product and core engineering.
 | **Borg Suite** | [INTERN Product Management Trainee](https://hireorbit.net/fresher-jobs/6b224418a4bbfbb36a6896b4?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Remote · Noida | Internship | — | 16 Dec |
 | **Limish** | [AI Website Operations Executive](https://hireorbit.net/fresher-jobs/6b224405a4bbfbb36a6896a1?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Tamil Nadu | Full-time | — | 16 Dec |
 | **Motorola Solutions** | [Business Analyst - Intern](https://hireorbit.net/fresher-jobs/6b2241d2b174a40fe10205cf?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Remote · Bengaluru | Internship | — | 16 Dec |
-| **Eco Care Consultant Private Limited** | [Fresher Environment Engineer/BSC,MSC Environment Science](https://hireorbit.net/fresher-jobs/6b21c8f0b174a40fe10204bf?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Ahmedabad | Full-time | ₹20,000.00 - ₹30,000.00 per month | 16 Dec |
-| **BLG Construction Services Pvt Ltd** | [Btech (Civil) Fresher](https://hireorbit.net/fresher-jobs/6b21c8eeb174a40fe10204b9?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Madhya Pradesh | Full-time | ₹8,000.00 - ₹15,000.00 per month | 16 Dec |
-| **Stalwarts Servicios** | [Bachelor of electrical and Mechanical Engineering - Freshers](https://hireorbit.net/fresher-jobs/6b21c8abb174a40fe10204b4?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | India | Full-time | ₹150,000.00 - ₹200,000.00 per year | 16 Dec |
-| **Peoplevia Business Solutions** | [Electrical Design Engineer](https://hireorbit.net/fresher-jobs/6b21b3c4b174a40fe10202de?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Full-time | — | 16 Dec |
-| **Forus Electric** | [Graduate Electrical Engineer (Fresher)](https://hireorbit.net/fresher-jobs/6b21b3c2b174a40fe10202d8?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | India | Full-time | — | 16 Dec |
-| **Maharshi Udhyog** | [Automation Engineer – Fresher (Electrical)](https://hireorbit.net/fresher-jobs/6b21b3c0b174a40fe10202d3?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Ahmedabad | Full-time | ₹20,000.00 - ₹30,000.00 per month | 16 Dec |
-| **SAN Engineering and Locomotive Company Limited** | [Graduate Engineer Trainee (GET) – Mechanical](https://hireorbit.net/fresher-jobs/6b21b3b9b174a40fe10202ce?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Hyderabad | Full-time | Up to ₹345,000.00 per year | 16 Dec |
-| **Stalwarts Servicios** | [Junior Quality Engineer](https://hireorbit.net/fresher-jobs/6b21b3b6b174a40fe10202ca?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Mumbai, Maharashtra | Full-time | ₹300,000.00 - ₹420,000.00 per year | 16 Dec |
-| **rudransh group** | [Production Trainee / Production Associate](https://hireorbit.net/fresher-jobs/6b21b3b4b174a40fe10202c6?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | India | Full-time | ₹14,000.00 - ₹18,000.00 per month | 16 Dec |
-| **Stalwarts Servicios** | [Bachelor of electrical and Mechanical Engineering - Freshers](https://hireorbit.net/fresher-jobs/6b21b3b2b174a40fe10202c2?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Maharashtra | Full-time | ₹150,000.00 - ₹200,000.00 per year | 16 Dec |
-| **Talent Truimph Rk Solutions** | [Diploma Engineer Fresher (DET) Manesar](https://hireorbit.net/fresher-jobs/6b21b3aeb174a40fe10202be?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Manesar | Full-time | ₹20,000 to ₹30,000/month gross | 16 Dec |
-| **Maharshi Udhyog** | [Fresher Mechanical Engineer](https://hireorbit.net/fresher-jobs/6b21b3abb174a40fe10202ba?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Ahmedabad | Full-time | From ₹25,000.00 per month | 16 Dec |
-| **Hydronumatic Seals and Services Pvt Ltd** | [Mechanical Engineer(Fresher)](https://hireorbit.net/fresher-jobs/6b21b3a9b174a40fe10202b6?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Pune | Full-time | ₹18,000.00 - ₹20,000.00 per month | 16 Dec |
-| **Hydronumatic Seals and Services Pvt Ltd** | [Mechanical Engineer(Fresher)](https://hireorbit.net/fresher-jobs/6b21b3a7b174a40fe10202b2?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Maharashtra | Full-time | ₹18,000.00 - ₹20,000.00 per month | 16 Dec |
-| **SMARTHMS & Solutions Pvt Ltd** | [Software Testing - Freshers:2025/2026](https://hireorbit.net/fresher-jobs/6b21b363b174a40fe10202ad?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | India | Full-time | ₹400,000.00 - ₹600,000.00 per year | 16 Dec |
-| **ADCI - Karnataka** | [SDE I Intern, Amazon University Talent Acquisition](https://hireorbit.net/fresher-jobs/6b2159ff70e4f4a9fd233d20?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru, Hyderabad | Internship | — | 15 Dec |
-| **Instawork** | [QA Interns // Robotics](https://hireorbit.net/fresher-jobs/6b20655c9435dee1b6397fbc?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 15 Dec |
-| **Instawork** | [Field Engineering Technician](https://hireorbit.net/fresher-jobs/6b20651a9435dee1b6397f89?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Contract | — | 15 Dec |
-| **Instawork** | [Data Collector & Annotator — Morning / Evening Shift](https://hireorbit.net/fresher-jobs/6b20650f9435dee1b6397f7d?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Full-time | ₹25,000/month +Incentives | 15 Dec |
-| **Instawork** | [Data Collector & Annotator - Night Shift](https://hireorbit.net/fresher-jobs/6b20650d9435dee1b6397f7a?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Full-time | ₹27,000/month + Incentives | 15 Dec |
-| **Celonis** | [Associate (AI) Solution Consultant](https://hireorbit.net/fresher-jobs/6b2064ff9435dee1b6397f6b?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Full-time | — | 15 Dec |
-| **Weekday** | [Data Entry Intern](https://hireorbit.net/fresher-jobs/6b2064fc9435dee1b6397f68?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 15 Dec |
-| **CloudSEK** | [Security Consultant Intern](https://hireorbit.net/fresher-jobs/6b2064f69435dee1b6397f62?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 15 Dec |
-| **Hevo Data** | [SDE I](https://hireorbit.net/fresher-jobs/6b2064f19435dee1b6397f5c?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Full-time | — | 15 Dec |
-| **Instawork** | [Hardware Intern — Robotics & AI](https://hireorbit.net/fresher-jobs/6b2064d89435dee1b6397f47?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 15 Dec |
-| **Covlant** | [Software Engineer Intern](https://hireorbit.net/fresher-jobs/6b2064d59435dee1b6397f44?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 15 Dec |
-| **Toddle** | [Visual UI Designer](https://hireorbit.net/fresher-jobs/6b2064cd9435dee1b6397f3b?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Remote · Bengaluru | Full-time | — | 15 Dec |
-| **Tower Research Capital** | [Intern](https://hireorbit.net/fresher-jobs/6b2064b89435dee1b6397f29?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | GIFT City, Gurugram | Internship | — | 15 Dec |
-| **Instawork** | [Quality Check Intern - Hardware](https://hireorbit.net/fresher-jobs/6b2064ac9435dee1b6397f1d?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 15 Dec |
-| **Karya** | [Research Engineering Intern, AI Evaluations](https://hireorbit.net/fresher-jobs/6b2064549435dee1b6397ed5?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 15 Dec |
-| **Rubrik** | [Product Management Intern](https://hireorbit.net/fresher-jobs/6b20644a9435dee1b6397ecc?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 15 Dec |
-| **Niyo** | [Design - Intern](https://hireorbit.net/fresher-jobs/6b2064199435dee1b6397e96?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 15 Dec |
-| **Toddle** | [Intern, Product Designer](https://hireorbit.net/fresher-jobs/6b2064039435dee1b6397e81?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 15 Dec |
-| **CloudSEK** | [Customer Threat Advisor - Intern (Offensive)](https://hireorbit.net/fresher-jobs/6b2063e89435dee1b6397e69?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 15 Dec |
 
-## 📈 Non-tech jobs and internships (285)
+## 📈 Non-tech jobs and internships (274)
 
 Sales, marketing, HR, finance, operations, support and content. Good for B.Com, BBA, BA and B.Sc freshers.
 
 | Company | Role | Location | Type | Pay | Added |
 | --- | --- | --- | --- | --- | --- |
-| **Weekday** | [Talent Operations Associate (Intern)](https://hireorbit.net/fresher-jobs/6b303489318e8a16de7f9fe7?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | India | Internship | — | 27 Dec |
+| **The Hackett Group** | [Trainee- Procurement Advisory](https://hireorbit.net/fresher-jobs/6b32dfe0995c9843a5513ebc?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Hyderabad | Full-time | — | 29 Dec |
+| **The Hackett Group** | [Trainee- IT Helpdesk Technician](https://hireorbit.net/fresher-jobs/6b32dfda995c9843a5513ea4?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Telangana | Full-time | — | 29 Dec |
+| **Digitide** | [Apprentice Customer Care](https://hireorbit.net/fresher-jobs/6b32dfd0995c9843a5513e7b?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Chennai | Apprenticeship | — | 29 Dec |
+| **StayVista** | [Executive - Supply Growth Acquisition](https://hireorbit.net/fresher-jobs/6b32dfca995c9843a5513e5a?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Mumbai | Full-time | — | 29 Dec |
+| **StayVista** | [Intern - Growth Marketing](https://hireorbit.net/fresher-jobs/6b32dfca995c9843a5513e57?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Mumbai | Internship | — | 29 Dec |
+| **Digitide** | [Apprentice Customer Care](https://hireorbit.net/fresher-jobs/6b32dfc7995c9843a5513e4a?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Mohali | Apprenticeship | — | 29 Dec |
+| **StayVista** | [Executive - Sales (Reservations)](https://hireorbit.net/fresher-jobs/6b32dfc6995c9843a5513e41?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Mumbai | Full-time | — | 29 Dec |
+| **Digitide** | [Apprentice Customer Care](https://hireorbit.net/fresher-jobs/6b32dfc4995c9843a5513e3b?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Mumbai | Apprenticeship | — | 29 Dec |
+| **Digitide** | [Apprentice Customer Care](https://hireorbit.net/fresher-jobs/6b32dfc2995c9843a5513e2b?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Bengaluru | Apprenticeship | — | 29 Dec |
+| **CSC** | [Senior Associate, Funds](https://hireorbit.net/fresher-jobs/6b32df7b995c9843a5513ddc?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Mumbai | Full-time | — | 29 Dec |
+| **Digitide** | [Apprentice Customer Care](https://hireorbit.net/fresher-jobs/6b32df69995c9843a5513dcd?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Indore | Apprenticeship | — | 29 Dec |
+| **Clarivate** | [Customer Care Advisor](https://hireorbit.net/fresher-jobs/6b32df4f995c9843a5513db2?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Chennai | Full-time | — | 29 Dec |
+| **Guidehouse** | [Junior Service Desk Engineer](https://hireorbit.net/fresher-jobs/6b32df39995c9843a5513d9a?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Chennai | Full-time | — | 29 Dec |
+| **EXL** | [Analyst](https://hireorbit.net/fresher-jobs/6b32df2a995c9843a5513d8e?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Bengaluru | Full-time | — | 29 Dec |
+| **Honeywell** | [Intern (Bachelor's)](https://hireorbit.net/fresher-jobs/6b32df0e995c9843a5513d6b?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Bengaluru | Internship | 40 K monthly | 29 Dec |
+| **EXL** | [Executive](https://hireorbit.net/fresher-jobs/6b32df00995c9843a5513d54?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Pune | Full-time | — | 29 Dec |
+| **EXL** | [Executive](https://hireorbit.net/fresher-jobs/6b32defd995c9843a5513d51?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Noida | Full-time | — | 29 Dec |
+| **EXL** | [Analyst](https://hireorbit.net/fresher-jobs/6b32def2995c9843a5513d47?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Gurugram | Full-time | — | 29 Dec |
+| **Bank of America** | [Team Member](https://hireorbit.net/fresher-jobs/6b32deed995c9843a5513d40?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Gurugram, Gandhinagar | Full-time | — | 29 Dec |
+| **HP** | [College Intern](https://hireorbit.net/fresher-jobs/6b32dec9995c9843a5513d1a?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Bengaluru | Internship | — | 29 Dec |
+| **EXL** | [Executive](https://hireorbit.net/fresher-jobs/6b32deb4995c9843a5513d07?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Gurugram | Full-time | — | 29 Dec |
+| **Digitide** | [Apprentice Customer Care](https://hireorbit.net/fresher-jobs/6b32deab995c9843a5513cfe?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Hyderabad | Apprenticeship | — | 29 Dec |
+| **The Hackett Group** | [Associate Analyst- HR Advisory](https://hireorbit.net/fresher-jobs/6b32de82995c9843a5513cd8?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Telangana | Full-time | — | 29 Dec |
+| **JLL** | [Intern – Soft Services](https://hireorbit.net/fresher-jobs/6b32de25995c9843a5513c85?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Mumbai | Internship | — | 29 Dec |
+| **Societe Generale** | [Trainee - Internal Audit](https://hireorbit.net/fresher-jobs/6b32de0e995c9843a5513c73?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Mumbai | Full-time | — | 29 Dec |
+| **CSC** | [Associate Client Order Coordinator](https://hireorbit.net/fresher-jobs/6b32de0a995c9843a5513c70?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Bengaluru, Chennai | Full-time | — | 29 Dec |
+| **Sarvam AI** | [Customer Experience Intern](https://hireorbit.net/fresher-jobs/6b32ddd4995c9843a5513c35?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Bengaluru | Internship | — | 29 Dec |
+| **Weekday** | [Talent Operations Associate (Intern)](https://hireorbit.net/fresher-jobs/6b303489318e8a16de7f9fe7?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | India | Internship | — | 27 Dec |
 | **PlanetSpark** | [Business Development (Sales) Associate - Fresher](https://hireorbit.net/fresher-jobs/6b2ee340318e8a16de7f98a9?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Nagpur | Full-time | ₹ 6,50,000 - 7,50,000 /year | 26 Dec |
 | **Placemein HR Solutions** | [Human Resource Executive - Fresher](https://hireorbit.net/fresher-jobs/6b2d9237318e8a16de7f8ea9?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Telangana | Full-time | ₹ 2,00,400 - 2,04,000 /year | 25 Dec |
 | **pro loan adviser** | [Junior Business Development Executive - Fresher / Entry Level](https://hireorbit.net/fresher-jobs/6b2d9235318e8a16de7f8ea5?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Hyderabad | Full-time | 15,000 per month (flat in-hand salary) | 25 Dec |
@@ -535,51 +559,55 @@ Sales, marketing, HR, finance, operations, support and content. Good for B.Com, 
 | **Indus Towers** | [Field Executive Site Acquisition MBA Fresher](https://hireorbit.net/fresher-jobs/6b2243a7a4bbfbb36a68965b?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | India | Full-time | CTC + 450 Mobile Allowance + 7500 Traveling Allowance + Quarterly Incentives (Pe | 16 Dec |
 | **Success Stairs Group Of Company** | [Telecaller](https://hireorbit.net/fresher-jobs/6b2243a5a4bbfbb36a689656?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bhopal | Full-time | — | 16 Dec |
 | **HCLTech** | [Process Associate / Order Management Specialist / O2C](https://hireorbit.net/fresher-jobs/6b22403db174a40fe10205ba?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Gurugram | Full-time | — | 16 Dec |
-| **HDFC Bank Limited** | [Relationship Officer - Merchant Services](https://hireorbit.net/fresher-jobs/6b21890770e4f4a9fd233d60?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Gurugram | Full-time | ₹ 5,90,000 - 10,20,000 per year | 16 Dec |
-| **uCertify** | [Sales Associate](https://hireorbit.net/fresher-jobs/6b214d5570e4f4a9fd233cfa?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Allahabad | Full-time | — | 15 Dec |
-| **Instawork** | [Operations Management Intern](https://hireorbit.net/fresher-jobs/6b2065539435dee1b6397fb6?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 15 Dec |
-| **Instawork** | [Inventory Management Intern](https://hireorbit.net/fresher-jobs/6b2065379435dee1b6397fa4?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 15 Dec |
-| **Instawork** | [IT Intern – Gadget & Tech Support Operations](https://hireorbit.net/fresher-jobs/6b2065329435dee1b6397fa1?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 15 Dec |
-| **Kuku FM** | [Promo Writing Intern - Non Fiction](https://hireorbit.net/fresher-jobs/6b20651c9435dee1b6397f8c?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 15 Dec |
-| **Kuku FM** | [Admin Intern](https://hireorbit.net/fresher-jobs/6b2065179435dee1b6397f86?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 15 Dec |
-| **Sprinto** | [Revenue & Operations Intern](https://hireorbit.net/fresher-jobs/6b2065139435dee1b6397f80?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru, Remote | Internship | — | 15 Dec |
-| **Jupiter** | [Customer support executive](https://hireorbit.net/fresher-jobs/6b2065099435dee1b6397f77?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Full-time | — | 15 Dec |
-| **Instawork** | [HR Intern](https://hireorbit.net/fresher-jobs/6b2065079435dee1b6397f74?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | ₹20,000 per month + ₹200 per day food allowance | 15 Dec |
-| **Loop Health** | [Sales Development Representative](https://hireorbit.net/fresher-jobs/6b2064f49435dee1b6397f5f?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Mumbai, Bengaluru | Full-time | — | 15 Dec |
-| **Eka Care** | [HR Intern — Talent Acquisition](https://hireorbit.net/fresher-jobs/6b2064e29435dee1b6397f53?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 15 Dec |
-| **Weekday** | [Talent Operations Associate Consultant](https://hireorbit.net/fresher-jobs/6b2064dd9435dee1b6397f4d?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Remote | Contract | — | 15 Dec |
-| **Weekday** | [Business Development Associate Intern](https://hireorbit.net/fresher-jobs/6b2064cb9435dee1b6397f38?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Remote | Internship | — | 15 Dec |
-| **Eka Care** | [Corporate Finance Intern](https://hireorbit.net/fresher-jobs/6b2064ba9435dee1b6397f2c?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | As per industry standards | 15 Dec |
-| **Paytm** | [Talent Acquisition Intern - Bangalore](https://hireorbit.net/fresher-jobs/6b2064b59435dee1b6397f26?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 15 Dec |
-| **Paytm** | [Talent Acquisition Intern - Noida](https://hireorbit.net/fresher-jobs/6b2064b29435dee1b6397f23?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Noida | Internship | — | 15 Dec |
-| **Weekday** | [Founder’s Office Intern](https://hireorbit.net/fresher-jobs/6b2064aa9435dee1b6397f1a?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | India | Internship | — | 15 Dec |
-| **Instawork** | [Finance Associate](https://hireorbit.net/fresher-jobs/6b2064959435dee1b6397f0e?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Full-time | — | 15 Dec |
-| **Tower Research Capital** | [HR Intern](https://hireorbit.net/fresher-jobs/6b2064939435dee1b6397f0b?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Gurugram | Internship | — | 15 Dec |
-| **Weekday** | [Talent Management Executive](https://hireorbit.net/fresher-jobs/6b2064909435dee1b6397f08?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Full-time | — | 15 Dec |
-| **Instawork** | [Business Development Executive](https://hireorbit.net/fresher-jobs/6b2064829435dee1b6397f05?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Contract | Earn upto ₹55,000 per month. Base Stipend: ₹30,000 per month Performance Incenti | 15 Dec |
-| **Paytm** | [Intern - Talent Acquisition](https://hireorbit.net/fresher-jobs/6b20647d9435dee1b6397eff?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Gurugram, Noida | Internship | — | 15 Dec |
-| **Teachmint** | [Pre-Sales Intern](https://hireorbit.net/fresher-jobs/6b2064749435dee1b6397ef6?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 15 Dec |
-| **Paytm** | [Talent Acquisition Intern](https://hireorbit.net/fresher-jobs/6b2064709435dee1b6397ef0?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Noida | Internship | — | 15 Dec |
-| **Paytm** | [Talent Acquisition Intern - IT Recruitment](https://hireorbit.net/fresher-jobs/6b20646d9435dee1b6397eed?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Noida | Internship | — | 15 Dec |
-| **Teachmint** | [Customer Support Intern](https://hireorbit.net/fresher-jobs/6b20646a9435dee1b6397eea?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | 18,000/month | 15 Dec |
-| **Weekday** | [Talent Operations Associate](https://hireorbit.net/fresher-jobs/6b2064649435dee1b6397ee4?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Remote | Full-time | ₹10,000–₹25,000/month fixed + ₹5,000–₹10,000/month performance bonus | 15 Dec |
-| **FamPay** | [People Operations Intern](https://hireorbit.net/fresher-jobs/6b2064629435dee1b6397ee1?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 15 Dec |
-| **Niyo** | [Product Growth & Community - Intern](https://hireorbit.net/fresher-jobs/6b2064359435dee1b6397eb7?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | competitive baseline stipend with performance-based bonuses | 15 Dec |
-| **Weekday** | [SDR Intern](https://hireorbit.net/fresher-jobs/6b20642e9435dee1b6397eae?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 15 Dec |
-| **Keka** | [Product Adoption Specialist](https://hireorbit.net/fresher-jobs/6b20641e9435dee1b6397e9c?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Hyderabad | Full-time | — | 15 Dec |
-| **Paytm** | [Talent Acquisition Intern- Product hiring](https://hireorbit.net/fresher-jobs/6b20640e9435dee1b6397e8d?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Noida | Internship | — | 15 Dec |
-| **Zeta** | [Intern - People Partner](https://hireorbit.net/fresher-jobs/6b2064009435dee1b6397e7e?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 15 Dec |
-| **CloudSEK** | [Product Specialist - Intern](https://hireorbit.net/fresher-jobs/6b2063ec9435dee1b6397e6c?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 15 Dec |
-| **Weekday** | [Sales Intern](https://hireorbit.net/fresher-jobs/6b2063df9435dee1b6397e60?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Remote · Bengaluru | Internship | — | 15 Dec |
-| **Stripe** | [People Support Associate (Recruitment Coordination)](https://hireorbit.net/fresher-jobs/6b2063ab9435dee1b6397e39?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Full-time | — | 15 Dec |
-| **Keka** | [Sales Development Representative Intern](https://hireorbit.net/fresher-jobs/6b20639a9435dee1b6397e2d?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Hyderabad | Internship | — | 15 Dec |
 
-## 🏥 Healthcare, teaching and more (75)
+## 🏥 Healthcare, teaching and more (99)
 
 Everything else that is open to freshers.
 
 | Company | Role | Location | Type | Pay | Added |
 | --- | --- | --- | --- | --- | --- |
+| **The Hackett Group** | [Trainee - SAP QM](https://hireorbit.net/fresher-jobs/6b32dfe1995c9843a5513ebf?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Hyderabad | Full-time | — | 29 Dec |
+| **R1 RCM** | [Certified Freshers Medical Coding- Chennai](https://hireorbit.net/fresher-jobs/6b32dfdf995c9843a5513eb9?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Chennai | Full-time | — | 29 Dec |
+| **The Hackett Group** | [Trainee-SAP ABAP](https://hireorbit.net/fresher-jobs/6b32dfdf995c9843a5513eb6?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Telangana | Full-time | — | 29 Dec |
+| **The Hackett Group** | [Trainee EZCommerce](https://hireorbit.net/fresher-jobs/6b32dfde995c9843a5513eb3?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Hyderabad | Full-time | — | 29 Dec |
+| **The Hackett Group** | [Trainee SAP-PP](https://hireorbit.net/fresher-jobs/6b32dfdd995c9843a5513eb0?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Telangana | Full-time | — | 29 Dec |
+| **The Hackett Group** | [SAP FICO- Trainee](https://hireorbit.net/fresher-jobs/6b32dfdc995c9843a5513eaa?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Telangana | Full-time | — | 29 Dec |
+| **The Hackett Group** | [Intern - SAP Trainee](https://hireorbit.net/fresher-jobs/6b32dfdb995c9843a5513ea7?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Telangana | Internship | — | 29 Dec |
+| **R1 RCM** | [Apprentice](https://hireorbit.net/fresher-jobs/6b32dfd9995c9843a5513ea1?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Noida | Apprenticeship | — | 29 Dec |
+| **The Hackett Group** | [Trainee - SAP EWM](https://hireorbit.net/fresher-jobs/6b32dfd8995c9843a5513e9e?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Telangana | Full-time | — | 29 Dec |
+| **The Hackett Group** | [Trainee-SAP MM](https://hireorbit.net/fresher-jobs/6b32dfd6995c9843a5513e93?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Telangana | Full-time | — | 29 Dec |
+| **R1 RCM** | [Medical Coding - Certified Freshers (IP & OP)](https://hireorbit.net/fresher-jobs/6b32dfd5995c9843a5513e90?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Hyderabad | Full-time | — | 29 Dec |
+| **StayVista** | [Intern - Demand Generation](https://hireorbit.net/fresher-jobs/6b32dfd3995c9843a5513e8d?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Mumbai | Internship | — | 29 Dec |
+| **Walmart Global Tech** | [(IND) Grad Intern - No Work Experience](https://hireorbit.net/fresher-jobs/6b32dfd2995c9843a5513e84?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Bengaluru | Internship | — | 29 Dec |
+| **Nextracker** | [Intern- Systems Engineering](https://hireorbit.net/fresher-jobs/6b32dfd1995c9843a5513e7e?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Hyderabad | Internship | — | 29 Dec |
+| **Digitide** | [Apprentice](https://hireorbit.net/fresher-jobs/6b32dfcf995c9843a5513e75?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Bengaluru | Apprenticeship | — | 29 Dec |
+| **Digitide** | [Trainee](https://hireorbit.net/fresher-jobs/6b32dfce995c9843a5513e72?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Chennai | Full-time | — | 29 Dec |
+| **Digitide** | [Campus Hiring Application](https://hireorbit.net/fresher-jobs/6b32dfcd995c9843a5513e69?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | India | Full-time | — | 29 Dec |
+| **StayVista** | [Intern - Interiors & Styling](https://hireorbit.net/fresher-jobs/6b32dfcc995c9843a5513e66?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Mumbai | Internship | — | 29 Dec |
+| **The Hackett Group** | [Trainee/Associate Consultant-SAP MM (Replacement-Sreenivasulu Patnam)](https://hireorbit.net/fresher-jobs/6b32dfcc995c9843a5513e63?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Telangana | Full-time | — | 29 Dec |
+| **StayVista** | [Intern - Food & Beverages](https://hireorbit.net/fresher-jobs/6b32dfcb995c9843a5513e60?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Mumbai | Internship | — | 29 Dec |
+| **The Hackett Group** | [Trainee](https://hireorbit.net/fresher-jobs/6b32dfcb995c9843a5513e5d?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Telangana | Full-time | — | 29 Dec |
+| **The Hackett Group** | [Trainee - SAP MM US AMS](https://hireorbit.net/fresher-jobs/6b32dfc8995c9843a5513e4d?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Telangana | Full-time | — | 29 Dec |
+| **StayVista** | [Intern - Acquisition](https://hireorbit.net/fresher-jobs/6b32dfc6995c9843a5513e44?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Goa | Internship | — | 29 Dec |
+| **StayVista** | [Intern - Revenue](https://hireorbit.net/fresher-jobs/6b32dfc3995c9843a5513e31?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Mumbai | Internship | — | 29 Dec |
+| **Group Bayport** | [Intern - Catalog](https://hireorbit.net/fresher-jobs/6b32dfc2995c9843a5513e2e?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Ahmedabad | Internship | — | 29 Dec |
+| **Deutsche Bank** | [CFO Intern](https://hireorbit.net/fresher-jobs/6b32dfc2995c9843a5513e28?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | India | Internship | — | 29 Dec |
+| **Deutsche Bank** | [Apprentice Hiring for 2026- 2027](https://hireorbit.net/fresher-jobs/6b32dfbf995c9843a5513e22?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | India | Apprenticeship | — | 29 Dec |
+| **Deutsche Bank** | [Apprentice Hiring for 2026- 2027](https://hireorbit.net/fresher-jobs/6b32dfb6995c9843a5513e16?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Mumbai | Apprenticeship | — | 29 Dec |
+| **Deutsche Bank** | [Apprentice Hiring for 2027- 2028](https://hireorbit.net/fresher-jobs/6b32df78995c9843a5513dd9?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Mumbai | Apprenticeship | — | 29 Dec |
+| **Clarivate** | [Associate Metadata Librarian - MARC](https://hireorbit.net/fresher-jobs/6b32df75995c9843a5513dd6?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Chennai | Full-time | — | 29 Dec |
+| **Guidehouse** | [Junior Process Associate](https://hireorbit.net/fresher-jobs/6b32dedc995c9843a5513d31?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Thiruvananthapuram | Full-time | — | 29 Dec |
+| **JLL** | [Intern Technical](https://hireorbit.net/fresher-jobs/6b32dea3995c9843a5513cf5?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Mumbai | Internship | — | 29 Dec |
+| **Mondelez International** | [Project Intern, MDS](https://hireorbit.net/fresher-jobs/6b32de18995c9843a5513c7c?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Mumbai, Remote | Internship | — | 29 Dec |
+| **EXL** | [Executive](https://hireorbit.net/fresher-jobs/6b32de06995c9843a5513c6d?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Maharashtra | Full-time | — | 29 Dec |
+| **EXL** | [Executive](https://hireorbit.net/fresher-jobs/6b32de03995c9843a5513c6a?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Haryana | Full-time | — | 29 Dec |
+| **CureBay** | [Pharmacist - Suliapada](https://hireorbit.net/fresher-jobs/6b32ddd7995c9843a5513c39?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Odisha | Full-time | — | 29 Dec |
+| **Agrim** | [Catalogue Intern](https://hireorbit.net/fresher-jobs/6b32ddd0995c9843a5513c32?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Gurugram | Internship | ₹12,000 per month | 29 Dec |
+| **CureBay** | [Nurse - Chandpura](https://hireorbit.net/fresher-jobs/6b32ddcd995c9843a5513c2f?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Patna | Full-time | — | 29 Dec |
+| **CureBay** | [Nurse - Masrakh](https://hireorbit.net/fresher-jobs/6b32ddca995c9843a5513c2c?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Patna | Full-time | — | 29 Dec |
+| **CureBay** | [Phlebotomist - Masrakh](https://hireorbit.net/fresher-jobs/6b32ddc7995c9843a5513c29?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Patna | Full-time | — | 29 Dec |
+| **CureBay** | [Nurse - Bagdov](https://hireorbit.net/fresher-jobs/6b32ddc4995c9843a5513c26?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Patna | Full-time | — | 29 Dec |
+| **CureBay** | [Phlebotomist - Bagdov](https://hireorbit.net/fresher-jobs/6b32ddc2995c9843a5513c23?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) 🆕 | Patna | Full-time | — | 29 Dec |
 | **KPMG India** | [Executive-KDNI](https://hireorbit.net/fresher-jobs/6b2d91ee318e8a16de7f8e39?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Gurugram, Mumbai | Full-time | — | 25 Dec |
 | **CureBay** | [Concierge Executive - Ranchi](https://hireorbit.net/fresher-jobs/6b2d91ba318e8a16de7f8df6?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Ranchi | Full-time | — | 25 Dec |
 | **CureBay** | [Pool Pharmacist - Panikoili](https://hireorbit.net/fresher-jobs/6b2d91b5318e8a16de7f8def?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | India | Full-time | — | 25 Dec |
@@ -595,7 +623,6 @@ Everything else that is open to freshers.
 | **CureBay** | [Pool Phlebotomist - Ranchi](https://hireorbit.net/fresher-jobs/6b243aec9651343d6d72dc4d?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Ranchi | Full-time | — | 18 Dec |
 | **CureBay** | [Nurse - Mahaling](https://hireorbit.net/fresher-jobs/6b243ae59651343d6d72dc45?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | India | Full-time | — | 18 Dec |
 | **CureBay** | [Phlebotomist - Trisulia](https://hireorbit.net/fresher-jobs/6b243ae19651343d6d72dc42?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | India | Full-time | — | 18 Dec |
-| **Agrim** | [Catalogue Intern](https://hireorbit.net/fresher-jobs/6b243ade9651343d6d72dc3f?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Gurugram | Internship | ₹12,000 per month | 18 Dec |
 | **CureBay** | [Pharmacist - Bamra](https://hireorbit.net/fresher-jobs/6b243ada9651343d6d72dc3c?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Odisha | Full-time | — | 18 Dec |
 | **CureBay** | [Nurse - Mandar](https://hireorbit.net/fresher-jobs/6b243ac59651343d6d72dc25?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Jharkhand | Full-time | — | 18 Dec |
 | **CureBay** | [Nurse - Pithoria](https://hireorbit.net/fresher-jobs/6b243ac19651343d6d72dc1b?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Jharkhand | Full-time | — | 18 Dec |
@@ -631,30 +658,13 @@ Everything else that is open to freshers.
 | **CureBay** | [Phlebotomist - Aliganj (Jamui)](https://hireorbit.net/fresher-jobs/6b243a059651343d6d72dafc?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Patna | Full-time | — | 18 Dec |
 | **CureBay** | [Nurse - Sargaon](https://hireorbit.net/fresher-jobs/6b2439fb9651343d6d72daf2?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | India | Full-time | — | 18 Dec |
 | **CureBay** | [Nurse - Prathipadu](https://hireorbit.net/fresher-jobs/6b2439f49651343d6d72daec?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bhubaneswar | Full-time | — | 18 Dec |
-| **CureBay** | [Nurse - Kakarpalli](https://hireorbit.net/fresher-jobs/6b2439f09651343d6d72dae9?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bhubaneswar | Full-time | — | 18 Dec |
-| **CureBay** | [Pharmacist - Thelkoli](https://hireorbit.net/fresher-jobs/6b2439ed9651343d6d72dae1?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | India | Full-time | — | 18 Dec |
-| **CureBay** | [Nurse - Fatehpur (Bhagalpur)](https://hireorbit.net/fresher-jobs/6b2439e69651343d6d72dada?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Patna | Full-time | — | 18 Dec |
-| **CureBay** | [Phlebotomist - Fatehpur (Bhagalpur)](https://hireorbit.net/fresher-jobs/6b2439e29651343d6d72dad0?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Patna | Full-time | — | 18 Dec |
 | **Fynd** | [Retail Tech Transformation Intern](https://hireorbit.net/fresher-jobs/6b2439df9651343d6d72dacb?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Mumbai | Internship | — | 18 Dec |
-| **CureBay** | [Nurse - Suliapada](https://hireorbit.net/fresher-jobs/6b2439dc9651343d6d72dac8?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | India | Full-time | — | 18 Dec |
-| **CureBay** | [Pool Pharmacist - Gundardehi](https://hireorbit.net/fresher-jobs/6b2439cf9651343d6d72daae?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | India | Full-time | — | 18 Dec |
-| **CureBay** | [Pharmacist - Gunupur](https://hireorbit.net/fresher-jobs/6b2439cc9651343d6d72daab?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bhubaneswar | Full-time | — | 18 Dec |
-| **CureBay** | [Nurse - Barahiya (Lakhisarai)](https://hireorbit.net/fresher-jobs/6b2439c99651343d6d72daa8?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Patna | Full-time | — | 18 Dec |
-| **CureBay** | [Phlebotomist - Barahiya (Lakhisarai)](https://hireorbit.net/fresher-jobs/6b2439c59651343d6d72daa3?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Patna | Full-time | — | 18 Dec |
-| **CureBay** | [Nurse - Khagaria (Khagaria)](https://hireorbit.net/fresher-jobs/6b2439c29651343d6d72da9d?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Patna | Full-time | — | 18 Dec |
-| **CureBay** | [Phlebotomist - Khagaria (Khagaria)](https://hireorbit.net/fresher-jobs/6b2439be9651343d6d72da98?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Patna | Full-time | — | 18 Dec |
-| **CureBay** | [Nurse - Srungavarapukota](https://hireorbit.net/fresher-jobs/6b2439b09651343d6d72da8a?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bhubaneswar | Full-time | — | 18 Dec |
-| **CureBay** | [Phlebotomist - Srungavarapukota](https://hireorbit.net/fresher-jobs/6b2439ab9651343d6d72da87?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bhubaneswar | Full-time | — | 18 Dec |
 | **Snitch** | [Category Intern – Long Tail](https://hireorbit.net/fresher-jobs/6b24399c9651343d6d72da7b?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 18 Dec |
 | **Housr** | [Intern](https://hireorbit.net/fresher-jobs/6b23c61323c3d75c40d550ae?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Gurugram | Internship | 25K INR/month | 17 Dec |
 | **Zippee** | [MIS Intern](https://hireorbit.net/fresher-jobs/6b2305eb835456ff51cc7292?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Gurugram | Internship | — | 17 Dec |
 | **Adda247** | [Intern](https://hireorbit.net/fresher-jobs/6b2305e2835456ff51cc7287?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Haryana | Internship | — | 17 Dec |
 | **Adda247** | [Career Counsellor](https://hireorbit.net/fresher-jobs/6b230591835456ff51cc722b?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | — | — | 17 Dec |
 | **American Express** | [Apprentice](https://hireorbit.net/fresher-jobs/6b2294c46b972f7745b66303?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Gurugram | Apprenticeship | — | 16 Dec |
-| **Teachmint** | [Trainer (North)](https://hireorbit.net/fresher-jobs/6b21b348b174a40fe102029d?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Chandigarh, Bengaluru | Full-time | — | 16 Dec |
-| **HP** | [HP College Intern - Technical](https://hireorbit.net/fresher-jobs/6b212abb671b612d084e4676?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Gurugram | Internship | — | 15 Dec |
-| **Eka Care** | [Medical Intern – Health & Technology Internship](https://hireorbit.net/fresher-jobs/6b20652a9435dee1b6397f9b?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Bengaluru | Internship | — | 15 Dec |
-| **Weekday** | [Interview Coordination & No-Show Specialist Intern](https://hireorbit.net/fresher-jobs/6b20643d9435dee1b6397ebd?utm_source=github&utm_medium=readme&utm_campaign=fresher-jobs-list) | Remote | Internship | 10k - 20k (fixed and variable) | 15 Dec |
 
 ---
 
